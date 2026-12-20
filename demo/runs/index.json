@@ -1,0 +1,95 @@
+[
+  {
+    "file": "20261214_233409.pkl",
+    "saved_at": "2026-12-14 23:34",
+    "run_key": [
+      4635,
+      160,
+      17455,
+      "A008904",
+      42,
+      0.7,
+      0.15,
+      0.15,
+      []
+    ],
+    "seed": 42,
+    "excluded": [],
+    "features": [
+      "relocation_ready",
+      "education_level_ord",
+      "education_field",
+      "experience_months",
+      "n_jobs",
+      "last_job_tenure_months",
+      "employment_gap_months",
+      "certificates_count",
+      "grade_self_reported_ord",
+      "grade_ord",
+      "english_level_ord",
+      "english_required_ord",
+      "same_city",
+      "has_cover_letter",
+      "has_github",
+      "same_format",
+      "same_role",
+      "required_coverage",
+      "nice_coverage",
+      "skills_jaccard",
+      "months_above_required",
+      "desired_salary_rub",
+      "salary_gap_rub",
+      "resume_cosine"
+    ],
+    "loaded": {
+      "candidates": 4635,
+      "vacancies": 160,
+      "applications": 17455
+    },
+    "split": [
+      {
+        "часть": "train",
+        "строк": 12245,
+        "доля строк": 0.7015181896304784,
+        "людей": 3150,
+        "доля людей": 0.7,
+        "доля прохождений": 0.22147815434871376
+      },
+      {
+        "часть": "val",
+        "строк": 2626,
+        "доля строк": 0.15044399885419651,
+        "людей": 675,
+        "доля людей": 0.15,
+        "доля прохождений": 0.23952779893373952
+      },
+      {
+        "часть": "test",
+        "строк": 2584,
+        "доля строк": 0.14803781151532514,
+        "людей": 675,
+        "доля людей": 0.15,
+        "доля прохождений": 0.21826625386996903
+      }
+    ],
+    "logreg_error": "Эмбеддинги в демо не считаются. Логистическая регрессия на признаке resume_embed_cosine не обучена.",
+    "positive_weight": 3.515117994100295,
+    "best_iteration": 286,
+    "metrics": {
+      "Логистическая регрессия": {
+        "threshold": 0.55,
+        "roc_auc": 0.752687223509585,
+        "f1": 0.48488745980707393,
+        "precision": 0.38042381432896066,
+        "recall": 0.6684397163120568
+      },
+      "CatBoost": {
+        "threshold": 0.61,
+        "roc_auc": 0.828154185099361,
+        "f1": 0.5630066322770818,
+        "precision": 0.4817150063051702,
+        "recall": 0.6773049645390071
+      }
+    }
+  }
+]

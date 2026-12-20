@@ -1,0 +1,11 @@
+pandas==3.1.2
+numpy==2.5.5
+matplotlib==3.11.2
+scikit-learn==1.10.0
+catboost==1.2.10
+shap==0.54.1
+sentence-transformers==6.3.0
+torch==2.15.0
+streamlit==1.68.0
+ipython==9.19.1
+ipykernel==7.4.0
