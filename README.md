@@ -13,7 +13,10 @@
 | `demo/` | Streamlit-демо: данные, обучение, пара, агент |
 | `tasks/dataset.zip` | Исходные CSV курса |
 | `tasks/dataset/` | Те же CSV после распаковки |
-| `pres/` | Слайды и сравнение моделей |
+| `pres/ASTON_ver04.pptx` | Презентация |
+| `pres/ASTON_ver04.pdf` | Та же презентация в PDF |
+| `pres/figures/` | Графики для слайдов |
+| `pres/сравнение_моделей.md` | Сравнение моделей |
 | `requirements.txt` | Версии пакетов, на которых получен записанный результат |
 
 Рабочий ноутбук — `code/ASTON_ver02.ipynb`.
@@ -133,3 +136,4 @@ os.environ.setdefault("LLM_MODEL", "qwen2.5:3b")
 - `code/catboost_info/` — журналы обучения CatBoost появляются при прогоне
 - `ideas/` — рабочие картинки разбора, в репозиторий не входят
 - `code/ASTON_ver01.ipynb` — черновик, в репозиторий не входит
+- остальные файлы `pres/`, кроме `ASTON_ver04.pptx`, `ASTON_ver04.pdf`, `figures/` и `сравнение_моделей.md`

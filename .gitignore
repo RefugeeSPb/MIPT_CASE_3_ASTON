@@ -8,3 +8,6 @@ __pycache__/
 code/catboost_info/
 ideas/
 code/ASTON_ver01.ipynb
+pres/*.pptx
+!pres/ASTON_ver04.pptx
+pres/ASTON_ver02_presentation.md
